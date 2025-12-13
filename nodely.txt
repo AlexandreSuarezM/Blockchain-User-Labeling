@@ -1,0 +1,6 @@
+Guia básica per al noddely
+A la main page del nodely quick start
+Tenim 2 opcions d'us triant pip install SDK …
+i fent anar el programa
+1 . el querry es de la testnet
+2 . Diu de posar el node no se tinc.
