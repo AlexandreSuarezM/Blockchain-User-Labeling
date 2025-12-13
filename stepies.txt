@@ -1,0 +1,22 @@
+1.
+familiaritzarme amb el noodely
+Aquí tindre totes les dades disponbiles
+2.
+Fer un analisi de les dades del noodely
+Aixo implica redaccio sobre que es que espero i que podem fer amb cadauna
+Per ultim moureles agilment a qualsevol interficie per procesar.
+3.
+Fer break de les tasques.
+
+
+
+
+5. Pregunta n1
+	En la situacio en la que fem els trades en atomic
+	Com puc saber jo quina es la manera per separar les dades
+	Ie estic perdent info ?
+
+6. Val la pena fer narratives. ?
+7.
+El tema de les fases va per projectes
+Es a dir cada plan necesita pasar per les 4 fases si aixo fos cert garfos aniria a la part d'info,
